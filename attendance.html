@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance Dashboard</title>
+    <link rel="stylesheet" href="attendance.css">
+</head>
+<body>
+    <header>
+        <h1>📊 Student Attendance Dashboard</h1>
+    </header>
+
+    <main>
+        <section id="mark-attendance">
+            <h2>Mark Attendance</h2>
+            <input type="date" id="date">
+            <select id="subject">
+                <option value="">Select Subject</option>
+                <option>Math</option>
+                <option>Science</option>
+                <option>English</option>
+                <option>History</option>
+            </select>
+            <select id="status">
+                <option value="">Status</option>
+                <option>Present</option>
+                <option>Absent</option>
+            </select>
+            <button id="add-btn">Add Record</button>
+        </section>
+
+        <section id="attendance-table">
+            <h2>Attendance Records</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Subject</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body"></tbody>
+            </table>
+        </section>
+
+        <section id="summary">
+            <h2>Summary</h2>
+            <p>Total Classes: <span id="total-classes">0</span></p>
+            <p>Present: <span id="present-count">0</span></p>
+            <p>Attendance %: <span id="percentage">0%</span></p>
+            <canvas id="attendanceChart"></canvas>
+            <button id="download-btn">Download CSV Report</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Student Attendance Dashboard</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="attendance.js"></script>
+</body>
+</html>
